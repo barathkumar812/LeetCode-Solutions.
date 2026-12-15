@@ -7,6 +7,7 @@ My daily LeetCode practice — problem solutions, DSA concepts, and coding progr
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0001-two-sum) |
+| [0027-remove-element](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0035-search-insert-position) |
 | [0217-contains-duplicate](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0217-contains-duplicate) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -24,4 +25,8 @@ My daily LeetCode practice — problem solutions, DSA concepts, and coding progr
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0035-search-insert-position) |
+## Two Pointers
+|  |
+| ------- |
+| [0027-remove-element](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0027-remove-element) |
 <!---LeetCode Topics End-->
