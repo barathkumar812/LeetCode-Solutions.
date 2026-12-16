@@ -11,6 +11,7 @@ My daily LeetCode practice — problem solutions, DSA concepts, and coding progr
 | [0035-search-insert-position](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0035-search-insert-position) |
 | [0217-contains-duplicate](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0217-contains-duplicate) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0485-max-consecutive-ones](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0485-max-consecutive-ones) |
 ## Hash Table
 |  |
 | ------- |
