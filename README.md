@@ -33,5 +33,10 @@ My daily LeetCode practice — problem solutions, DSA concepts, and coding progr
 ## Math
 |  |
 | ------- |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/1523-count-odd-numbers-in-an-interval-range) |
+## Bit Manipulation
+|  |
+| ------- |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 <!---LeetCode Topics End-->
