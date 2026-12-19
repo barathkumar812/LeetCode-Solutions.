@@ -12,12 +12,14 @@ My daily LeetCode practice — problem solutions, DSA concepts, and coding progr
 | [0217-contains-duplicate](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0217-contains-duplicate) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0485-max-consecutive-ones) |
+| [1512-number-of-good-pairs](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/1512-number-of-good-pairs) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0217-contains-duplicate) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [1512-number-of-good-pairs](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/1512-number-of-good-pairs) |
 ## Sorting
 |  |
 | ------- |
@@ -35,9 +37,14 @@ My daily LeetCode practice — problem solutions, DSA concepts, and coding progr
 | ------- |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [1512-number-of-good-pairs](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/1512-number-of-good-pairs) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/1523-count-odd-numbers-in-an-interval-range) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+## Counting
+|  |
+| ------- |
+| [1512-number-of-good-pairs](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/1512-number-of-good-pairs) |
 <!---LeetCode Topics End-->
