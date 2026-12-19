@@ -30,4 +30,8 @@ My daily LeetCode practice — problem solutions, DSA concepts, and coding progr
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0027-remove-element) |
+## Math
+|  |
+| ------- |
+| [1523-count-odd-numbers-in-an-interval-range](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/1523-count-odd-numbers-in-an-interval-range) |
 <!---LeetCode Topics End-->
