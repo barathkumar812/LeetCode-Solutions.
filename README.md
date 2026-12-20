@@ -38,6 +38,7 @@ My daily LeetCode practice — problem solutions, DSA concepts, and coding progr
 | [0007-reverse-integer](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0009-palindrome-number) |
 | [0258-add-digits](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0258-add-digits) |
+| [0263-ugly-number](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0263-ugly-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1512-number-of-good-pairs](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/1512-number-of-good-pairs) |
