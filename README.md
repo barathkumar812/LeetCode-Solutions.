@@ -17,6 +17,7 @@ My daily LeetCode practice — problem solutions, DSA concepts, and coding progr
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0013-roman-to-integer) |
 | [0217-contains-duplicate](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0217-contains-duplicate) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/1512-number-of-good-pairs) |
@@ -37,6 +38,7 @@ My daily LeetCode practice — problem solutions, DSA concepts, and coding progr
 | ------- |
 | [0007-reverse-integer](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0013-roman-to-integer) |
 | [0231-power-of-two](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0263-ugly-number) |
@@ -65,4 +67,8 @@ My daily LeetCode practice — problem solutions, DSA concepts, and coding progr
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0231-power-of-two) |
+## String
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0013-roman-to-integer) |
 <!---LeetCode Topics End-->
