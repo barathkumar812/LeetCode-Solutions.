@@ -9,6 +9,7 @@ My daily LeetCode practice — problem solutions, DSA concepts, and coding progr
 | [0001-two-sum](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0001-two-sum) |
 | [0027-remove-element](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0035-search-insert-position) |
+| [0204-count-primes](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0217-contains-duplicate) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0485-max-consecutive-ones) |
@@ -41,6 +42,7 @@ My daily LeetCode practice — problem solutions, DSA concepts, and coding progr
 | [0009-palindrome-number](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0069-sqrtx) |
+| [0204-count-primes](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0263-ugly-number) |
@@ -64,6 +66,7 @@ My daily LeetCode practice — problem solutions, DSA concepts, and coding progr
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0258-add-digits) |
 ## Recursion
 |  |
@@ -77,4 +80,20 @@ My daily LeetCode practice — problem solutions, DSA concepts, and coding progr
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0069-sqrtx) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
