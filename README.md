@@ -29,6 +29,7 @@ My daily LeetCode practice — problem solutions, DSA concepts, and coding progr
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0069-sqrtx) |
 ## Two Pointers
 |  |
 | ------- |
@@ -39,6 +40,7 @@ My daily LeetCode practice — problem solutions, DSA concepts, and coding progr
 | [0007-reverse-integer](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0013-roman-to-integer) |
+| [0069-sqrtx](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0069-sqrtx) |
 | [0231-power-of-two](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0263-ugly-number) |
@@ -71,4 +73,8 @@ My daily LeetCode practice — problem solutions, DSA concepts, and coding progr
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0013-roman-to-integer) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/barathkumar812/LeetCode-Solutions./tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
